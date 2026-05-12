@@ -1,4 +1,4 @@
-# 
+# Enhance your trading with new birdeye sniper bot | simulation-mode + token-launch-monitoring, the #1 birdeye sniper bot. Includes simulation-mode and token-launch-monitoring for a
 
 
 
